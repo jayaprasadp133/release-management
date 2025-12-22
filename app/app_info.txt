@@ -1,0 +1,9 @@
+Application Name : Customer Order Processing System
+Application Code : COPS
+Business Domain  : E-Commerce
+Owner Team       : Operations & Fulfillment
+Criticality      : High
+
+Description:
+This application validates customer orders, checks inventory,
+and forwards approved orders to downstream billing systems.
